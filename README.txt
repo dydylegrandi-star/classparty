@@ -1,0 +1,4 @@
+CLASSPARTY V1 — Node 20+, aucune dépendance externe.
+Render : nouveau dépôt GitHub, importer les quatre fichiers à la racine. New Web Service, Public Git Repository, Node, main, Frankfurt, Build npm install, Start npm start, Free.
+Local : npm start puis http://localhost:3000. Pour tester, ouvrir plusieurs fenêtres privées/profils ou onglets indépendants (sans duplication de session).
+Les salons sont en mémoire : redémarrage = perte des parties. Synchronisation HTTP toutes les 800 ms. Pas de chat, de compte ni de classement permanent. Les joueurs absents peuvent bloquer une partie ; l'hôte peut revenir au salon. Égalités de votes départagées par ordre de réception. Bluff Bar est une adaptation à trois vies sans roulette. Mots secrets : équipes alternées, premiers joueurs capitaines. Loup-garou : loups, voyante, sorcière, villageois.
